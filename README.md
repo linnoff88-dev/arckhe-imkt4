@@ -1,45 +1,47 @@
-ï»¿# timesmkt3 v4.5
+[![arckhe-imkt4 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imkt4/)
 
-**timesmkt3** ê¢â¬â sistema de automacao de conteudo para marketing digital usando agentes de IA coordenados por um bot Telegram.
+# timesmkt3 v4.5
 
-O sistema pesquisa, cria narrativa, gera imagens, produz videos, adapta copy para cada plataforma e publica ê¢â¬â tudo automatizado com aprovacoes humanas em cada etapa.
+**timesmkt3** — sistema de automacao de conteudo para marketing digital usando agentes de IA coordenados por um bot Telegram.
 
-> **VisêÂ£o geral do sistema (pêÂºblico)** ê¢â â [`doc/sistema.md`](doc/sistema.md)
-> Arquitetura tecnica completa ê¢â â [`CLAUDE.md`](CLAUDE.md)
-> Fluxo detalhado ê¢â â [`doc/fluxo-pipeline-v4.md`](doc/fluxo-pipeline-v4.md)
+O sistema pesquisa, cria narrativa, gera imagens, produz videos, adapta copy para cada plataforma e publica — tudo automatizado com aprovacoes humanas em cada etapa.
+
+> **Visão geral do sistema (público)** → [`doc/sistema.md`](doc/sistema.md)
+> Arquitetura tecnica completa → [`CLAUDE.md`](CLAUDE.md)
+> Fluxo detalhado → [`doc/fluxo-pipeline-v4.md`](doc/fluxo-pipeline-v4.md)
 
 ---
 
-## Pipeline ê¢â¬â 5 Estagios
+## Pipeline — 5 Estagios
 
 ```
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ  STAGE 1 ê¢â¬â Brief & Narrativa                           ê¢ââ
-ê¢ââ  Research Agent (Tavily)                                ê¢ââ
-ê¢ââ  Creative Director ê¢â â creative_brief.json                ê¢ââ
-ê¢ââ  Copywriter ê¢â â narrative.json                            ê¢ââ
-ê¢ââ  [APROVACAO]                                            ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-ê¢ââ  STAGE 2 ê¢â¬â Imagens                                      ê¢ââ
-ê¢ââ  Se fonte=api: gera imagens (KIE/Pollinations)          ê¢ââ
-ê¢ââ  Ad Creative Designer (Claude + Playwright)             ê¢ââ
-ê¢ââ  ê¢â â ads/*.png (carousel + stories)                       ê¢ââ
-ê¢ââ  [APROVACAO]                                            ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-ê¢ââ  STAGE 3 ê¢â¬â Video                                        ê¢ââ
-ê¢ââ  Quick: slideshow 10-20s (sempre roda)                  ê¢ââ
-ê¢ââ  Pro: 30-70s cARCKHÉtografico (sob demanda)              ê¢ââ
-ê¢ââ    Narracao ê¢â â Photography Dir ê¢â â Scene Plan ê¢â â Render     ê¢ââ
-ê¢ââ  [APROVACAO]                                            ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-ê¢ââ  STAGE 4 ê¢â¬â Plataformas                                  ê¢ââ
-ê¢ââ  Instagram/YouTube/TikTok/Facebook/Threads/LinkedIn     ê¢ââ
-ê¢ââ  [APROVACAO]                                            ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-ê¢ââ  STAGE 5 ê¢â¬â Distribuicao                                 ê¢ââ
-ê¢ââ  Upload Supabase ê¢â â Publish MD ê¢â â Posting                 ê¢ââ
-ê¢ââ  [APROVACAO FINAL]                                      ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
+┌─────────────────────────────────────────────────────────┐
+│  STAGE 1 — Brief & Narrativa                           │
+│  Research Agent (Tavily)                                │
+│  Creative Director → creative_brief.json                │
+│  Copywriter → narrative.json                            │
+│  [APROVACAO]                                            │
+├─────────────────────────────────────────────────────────┤
+│  STAGE 2 — Imagens                                      │
+│  Se fonte=api: gera imagens (KIE/Pollinations)          │
+│  Ad Creative Designer (Claude + Playwright)             │
+│  → ads/*.png (carousel + stories)                       │
+│  [APROVACAO]                                            │
+├─────────────────────────────────────────────────────────┤
+│  STAGE 3 — Video                                        │
+│  Quick: slideshow 10-20s (sempre roda)                  │
+│  Pro: 30-70s carckhetografico (sob demanda)              │
+│    Narracao → Photography Dir → Scene Plan → Render     │
+│  [APROVACAO]                                            │
+├─────────────────────────────────────────────────────────┤
+│  STAGE 4 — Plataformas                                  │
+│  Instagram/YouTube/TikTok/Facebook/Threads/LinkedIn     │
+│  [APROVACAO]                                            │
+├─────────────────────────────────────────────────────────┤
+│  STAGE 5 — Distribuicao                                 │
+│  Upload Supabase → Publish MD → Posting                 │
+│  [APROVACAO FINAL]                                      │
+└─────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -68,10 +70,10 @@ O sistema pesquisa, cria narrativa, gera imagens, produz videos, adapta copy par
 
 | Componente | Papel |
 |---|---|
-| **Bot Telegram** (`telegram/bot.js`) | Controlador ê¢â¬â recebe instrucoes, gerencia aprovacoes, avanca etapas |
+| **Bot Telegram** (`telegram/bot.js`) | Controlador — recebe instrucoes, gerencia aprovacoes, avanca etapas |
 | **Orchestrator** (`pipeline/orchestrator.js`) | Enfileira jobs no BullMQ por etapa |
 | **Worker** (`pipeline/worker.js`) | Executa agentes via Claude CLI |
-| **Agentes** | Especialistas ê¢â¬â cada um le seu SKILL.md + knowledge files |
+| **Agentes** | Especialistas — cada um le seu SKILL.md + knowledge files |
 | **Agente Revisor** | Aprovador automatico (modo "agente") |
 
 Cada agente roda como subprocess Claude (`claude -p <prompt> --dangerously-skip-permissions`). O bot spawna o worker, escuta sinais no stdout e avanca o pipeline.
@@ -102,15 +104,15 @@ Configurar via `/modos <etapa> <modo>` no Telegram ou no payload.
 
 | Valor | Alias | Comportamento |
 |---|---|---|
-| `api` | ê¢â¬â | Provider de IA do .env (IMAGE_PROVIDER) ou do payload |
+| `api` | — | Provider de IA do .env (IMAGE_PROVIDER) ou do payload |
 | `free` | `gratis` | Banco de imagens gratis (FREE_IMAGE_PROVIDER: pexels, unsplash, pixabay) |
 | `brand` | `marca` | Imagens de assets/ e imgs/ do projeto |
 | `folder` | `pasta` | Pasta especifica via image_folder no payload |
 
 Classificacao automatica:
-- **banner** ê¢â¬â imagem com texto/logo (nunca recorta, so letterbox)
-- **clip** ê¢â¬â arquivo de video (usa direto como fonte)
-- **raw** ê¢â¬â foto limpa (aplica Ken Burns: zoom, pan, drift)
+- **banner** — imagem com texto/logo (nunca recorta, so letterbox)
+- **clip** — arquivo de video (usa direto como fonte)
+- **raw** — foto limpa (aplica Ken Burns: zoom, pan, drift)
 
 ---
 
@@ -118,10 +120,10 @@ Classificacao automatica:
 
 | | Quick (default) | Pro (sob demanda) |
 |---|---|---|
-| Relacao | Independentes ê¢â¬â podem rodar juntos na mesma campanha | Independentes ê¢â¬â podem rodar juntos na mesma campanha |
+| Relacao | Independentes — podem rodar juntos na mesma campanha | Independentes — podem rodar juntos na mesma campanha |
 | Trigger | Sempre roda (skip_video para pular) | `video_mode: 'pro'` no payload |
 | Duracao | 10-20s | 30-60s |
-| Imagens | Usa PNGs do Designer (ads/) | Usa imgs/ (raw API) e assets/ (marca) ê¢â¬â nunca ads/ |
+| Imagens | Usa PNGs do Designer (ads/) | Usa imgs/ (raw API) e assets/ (marca) — nunca ads/ |
 | Narracao | Opcional | Obrigatoria |
 | Musica | Opcional | Sim |
 | Fluxo | Direto | Rascunho -> aprovacao -> final |
@@ -139,8 +141,8 @@ Dois agentes suportam modo simples (rapido) e premium (qualidade maxima):
 | Scene Plan | Sonnet + photo plan injetado (~1-2min) | Opus + prompt extenso completo (~5-8min) |
 
 Comandos no briefing:
-- `foto simples` / `foto premium` ê¢â¬â controla o Photography Director
-- `videoplan simples` / `videoplan premium` ê¢â¬â controla o Scene Plan
+- `foto simples` / `foto premium` — controla o Photography Director
+- `videoplan simples` / `videoplan premium` — controla o Scene Plan
 
 ---
 
@@ -152,10 +154,10 @@ Agentes de plataforma (Stage 4) adaptam a narrativa para cada rede. So rodam as 
 |---|---|---|---|
 | Instagram | carousel 1:1 + stories 9:16 | reels 9:16 | caption + hashtags |
 | YouTube | thumbnail 16:9 | video 16:9 + shorts 9:16 | titulo + descricao + tags |
-| TikTok | ê¢â¬â | video 9:16 | caption curto |
+| TikTok | — | video 9:16 | caption curto |
 | Facebook | feed 1:1/16:9 + stories 9:16 | video 16:9 + reels 9:16 | post longo |
-| Threads | opcional | ê¢â¬â | post 500 chars |
-| LinkedIn | 1200x627 | ê¢â¬â | post profissional |
+| Threads | opcional | — | post 500 chars |
+| LinkedIn | 1200x627 | — | post profissional |
 
 Cada agente pode pedir retrabalho (`rework_needed`, `video_format_request`) se o formato visual nao atende.
 
@@ -165,9 +167,9 @@ Cada agente pode pedir retrabalho (`rework_needed`, `video_format_request`) se o
 
 O Distribution Agent tem 3 responsabilidades:
 
-1. **Guardar** ê¢â¬â upload midia para Supabase, gera `media_urls.json`
-2. **Agendar** ê¢â¬â monta calendario unificado, gera Publish MD
-3. **Publicar** ê¢â¬â detecta APIs no .env, publica ou marca como manual
+1. **Guardar** — upload midia para Supabase, gera `media_urls.json`
+2. **Agendar** — monta calendario unificado, gera Publish MD
+3. **Publicar** — detecta APIs no .env, publica ou marca como manual
 
 A publicacao so executa quando o usuario referencia o Publish MD pelo nome.
 
@@ -207,7 +209,7 @@ O sistema escolhe automaticamente baseado nas API keys configuradas.
 | MiniMax | ~$0.01/1k chars | Alta |
 | **Piper (local)** | Gratis | Boa |
 
-O fluxo de fallback tenta vozes de TTS na ordem `ElevenLabs ê¢â â Fish Audio (Bella) ê¢â â MiniMax ê¢â â Piper`. Quando o ElevenLabs nêÂ£o estêÂ¡ disponêÂ­vel ele jêÂ¡ aciona a Fish, que usa a voz Bella por padrêÂ£o ê¢â¬â bastam `FISH_AUDIO_API_KEY` e o texto em pt-BR para ter uma narraêÂ§êÂ£o narrativa limpa.
+O fluxo de fallback tenta vozes de TTS na ordem `ElevenLabs → Fish Audio (Bella) → MiniMax → Piper`. Quando o ElevenLabs não está disponível ele já aciona a Fish, que usa a voz Bella por padrão — bastam `FISH_AUDIO_API_KEY` e o texto em pt-BR para ter uma narração narrativa limpa.
 
 MiniMax:
 - `MINIMAX_API_KEY` e `MINIMAX_GROUP_ID`
@@ -266,9 +268,9 @@ Verificar: `npm run media:status`
 ## Regras de Texto sobre Imagens
 
 1. **Analisar a imagem antes** de posicionar texto
-2. **Nunca cobrir rostos** ê¢â¬â texto so em areas livres
-3. **Texto deve caber no frame** ê¢â¬â padding 40px, overflow hidden
-4. **Gradientes localizados** ê¢â¬â so na zona do texto, opacidade 0.4-0.7
+2. **Nunca cobrir rostos** — texto so em areas livres
+3. **Texto deve caber no frame** — padding 40px, overflow hidden
+4. **Gradientes localizados** — so na zona do texto, opacidade 0.4-0.7
 
 | Imagem com... | Onde colocar texto |
 |---|---|
@@ -279,47 +281,47 @@ Verificar: `npm run media:status`
 
 ---
 
-## DireêÂ§êÂ£o Visual dos Ads ê¢â¬â Quem Decide o "Formato"
+## Direção Visual dos Ads — Quem Decide o "Formato"
 
-O visual de cada campanha (paleta, mood, tipografia, estilo fotogrêÂ¡fico) êÂ© decidido em **duas etapas em cadeia**, sem nenhum parêÂ¢metro fixo no payload por padrêÂ£o:
+O visual de cada campanha (paleta, mood, tipografia, estilo fotográfico) é decidido em **duas etapas em cadeia**, sem nenhum parâmetro fixo no payload por padrão:
 
 ### 1) Creative Director gera o `visual_direction`
 
-`skills/creative-director/SKILL.md` lêÂª o `research_brief.md` e produz `creative/creative_brief.json` contendo o bloco `visual_direction`:
+`skills/creative-director/SKILL.md` lê o `research_brief.md` e produz `creative/creative_brief.json` contendo o bloco `visual_direction`:
 
 ```json
 "visual_direction": {
-  "mood": "êÂ­ntimo e caloroso",
+  "mood": "íntimo e caloroso",
   "dominant_colors": ["#F5C47A", "#FF8C5A", "#0099FF"],
   "accent_colors": ["#FFD700"],
-  "photography_style": "retratos emocionais, close-ups de mêÂ£os...",
+  "photography_style": "retratos emocionais, close-ups de mãos...",
   "typography_mood": "serif elegante com hierarquia clara",
-  "key_visual_metaphor": "abraêÂ§o como ato de cuidado"
+  "key_visual_metaphor": "abraço como ato de cuidado"
 }
 ```
 
-Esse bloco **êÂ© o que define o formato visual da campanha**. O agente decide pelo tema ê¢â¬â por isso campanhas de temas distintos (ex.: `c0093-seis_chapeus` dark+azul vs. `c0098-dias_das_maes` êÂ¢mbar+coral) saem com identidades muito diferentes.
+Esse bloco **é o que define o formato visual da campanha**. O agente decide pelo tema — por isso campanhas de temas distintos (ex.: `c0093-seis_chapeus` dark+azul vs. `c0098-dias_das_maes` âmbar+coral) saem com identidades muito diferentes.
 
 ### 2) Ad Creative Designer renderiza seguindo o brief
 
-`skills/ad-creative-designer/SKILL.md` lêÂª o `creative_brief.json` e produz `ads/layout.json` + HTML/CSS/PNG. Tem liberdade total na estrutura do JSON e no design ê¢â¬â por isso atêÂ© a **shape do `layout.json`** difere entre campanhas (alguns têÂªm `typography`, outros têÂªm `concept`+`accent_color`, etc.).
+`skills/ad-creative-designer/SKILL.md` lê o `creative_brief.json` e produz `ads/layout.json` + HTML/CSS/PNG. Tem liberdade total na estrutura do JSON e no design — por isso até a **shape do `layout.json`** difere entre campanhas (alguns têm `typography`, outros têm `concept`+`accent_color`, etc.).
 
 ### Override manual via cockpit (UI v3.4+)
 
-Quando vocêÂª precisar **forêÂ§ar consistêÂªncia visual entre campanhas** (ex.: lote de 90 vêÂ­deos que precisam ter a mesma identidade), o Gerador (`/gerador` no cockpit) tem o accordion **"DireêÂ§êÂ£o visual (override do Creative Director)"** com os campos:
+Quando você precisar **forçar consistência visual entre campanhas** (ex.: lote de 90 vídeos que precisam ter a mesma identidade), o Gerador (`/gerador` no cockpit) tem o accordion **"Direção visual (override do Creative Director)"** com os campos:
 
 | Campo no form | Vai para o payload | Efeito |
 |---|---|---|
 | Layout type | `visual_direction_override.ad_layout_type` | `auto` / `product_focus` / `split` / `lifestyle` |
 | Mood / atmosfera | `visual_direction_override.mood` | sobrescreve o mood escolhido pelo agente |
-| Cores dominantes | `visual_direction_override.dominant_colors` (array) | hex separados por vêÂ­rgula |
-| Cores de acento | `visual_direction_override.accent_colors` (array) | hex separados por vêÂ­rgula |
+| Cores dominantes | `visual_direction_override.dominant_colors` (array) | hex separados por vírgula |
+| Cores de acento | `visual_direction_override.accent_colors` (array) | hex separados por vírgula |
 | Photography style | `visual_direction_override.photography_style` | string longa |
 | Typography mood | `visual_direction_override.typography_mood` | string curta |
 
 Vazio = agente decide. Preenchido = vira chave `visual_direction_override` no payload da campanha.
 
-> ê¢Å¡Â ê¯Â¸Â **Importante:** o `visual_direction_override` hoje êÂ© gravado no payload mas o pipeline ainda **nêÂ£o consome esses campos automaticamente**. Para que o override tenha efeito, êÂ© preciso ajustar `skills/creative-director/SKILL.md` para mesclar `payload.visual_direction_override` no `creative_brief.visual_direction` como hard constraint (sobrescrevendo a decisêÂ£o do agente). Esse hook fica do lado do skill ê¢â¬â a UI jêÂ¡ entrega os dados prontos no payload.
+> ⚠️ **Importante:** o `visual_direction_override` hoje é gravado no payload mas o pipeline ainda **não consome esses campos automaticamente**. Para que o override tenha efeito, é preciso ajustar `skills/creative-director/SKILL.md` para mesclar `payload.visual_direction_override` no `creative_brief.visual_direction` como hard constraint (sobrescrevendo a decisão do agente). Esse hook fica do lado do skill — a UI já entrega os dados prontos no payload.
 
 ---
 
@@ -341,51 +343,51 @@ Configuracao:
 
 ```
 timesmkt3/
-ê¢âÅê¢ââ¬ê¢ââ¬ prj/                             # Projetos (um por cliente/marca)
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ <projeto>/
-ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ assets/                  # Fotos e midia da marca
-ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ imgs/                    # Imagens de campanha
-ê¢ââ       ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ banners/             # Banners (nunca recortados)
-ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ knowledge/               # brand_identity.md, product_campaign.md, platform_guidelines.md
-ê¢ââ       ê¢ââê¢ââ¬ê¢ââ¬ outputs/
-ê¢ââ           ê¢ââê¢ââ¬ê¢ââ¬ <campanha>/
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ creative/        # creative_brief.json/.md
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ copy/            # narrative.json/.md
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ ads/             # layout.json, HTMLs, PNGs
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ video/           # scene plans, MP4s
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ platforms/       # instagram.json, youtube.json, etc.
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ audio/           # narracoes geradas
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ imgs/            # imagens geradas via API
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ logs/            # log por agente
-ê¢ââ               ê¢âÅê¢ââ¬ê¢ââ¬ media_urls.json  # URLs publicas do Supabase
-ê¢ââ               ê¢ââê¢ââ¬ê¢ââ¬ Publish *.md     # guia de publicacao
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ pipeline/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ orchestrator.js              # Enfileira jobs no BullMQ (5 stages)
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ worker.js                    # Executa agentes via Claude CLI
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ render-video-ffmpeg.js       # Renderiza video com ffmpeg
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ render-video.js              # Renderiza video com Remotion (qualidade profissional)
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ generate-image-kie.js        # Geracao de imagens via KIE API
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ generate-image-pollinations.js # Geracao de imagens via Pollinations
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ generate-audio.js            # Narracao via ElevenLabs
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ supabase-upload.js           # Upload para Supabase Storage
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ publish_now.js               # Publicacao generica em todas as plataformas
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ queues.js / redis.js         # Configuracao BullMQ + Redis
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ payloads/                    # JSONs de campanha de exemplo
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ telegram/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ bot.js                       # Comandos, fluxo, aprovacoes
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ session.js                   # Sessao por chat
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ formatter.js                 # Formatacao de mensagens
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ media.js                     # Envio de midia
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ config.js                    # Configuracao
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ skills/                          # Specs dos agentes (SKILL.md cada)
-ê¢âÅê¢ââ¬ê¢ââ¬ media/                           # Modulo multi-provider
-ê¢âÅê¢ââ¬ê¢ââ¬ remotion-ad/                     # Projeto Remotion
-ê¢âÅê¢ââ¬ê¢ââ¬ doc/                             # Documentacao
-ê¢âÅê¢ââ¬ê¢ââ¬ .env.example                     # Template de variaveis
-ê¢ââê¢ââ¬ê¢ââ¬ CLAUDE.md                        # Documentacao tecnica da arquitetura
+├── prj/                             # Projetos (um por cliente/marca)
+│   └── <projeto>/
+│       ├── assets/                  # Fotos e midia da marca
+│       ├── imgs/                    # Imagens de campanha
+│       │   └── banners/             # Banners (nunca recortados)
+│       ├── knowledge/               # brand_identity.md, product_campaign.md, platform_guidelines.md
+│       └── outputs/
+│           └── <campanha>/
+│               ├── creative/        # creative_brief.json/.md
+│               ├── copy/            # narrative.json/.md
+│               ├── ads/             # layout.json, HTMLs, PNGs
+│               ├── video/           # scene plans, MP4s
+│               ├── platforms/       # instagram.json, youtube.json, etc.
+│               ├── audio/           # narracoes geradas
+│               ├── imgs/            # imagens geradas via API
+│               ├── logs/            # log por agente
+│               ├── media_urls.json  # URLs publicas do Supabase
+│               └── Publish *.md     # guia de publicacao
+│
+├── pipeline/
+│   ├── orchestrator.js              # Enfileira jobs no BullMQ (5 stages)
+│   ├── worker.js                    # Executa agentes via Claude CLI
+│   ├── render-video-ffmpeg.js       # Renderiza video com ffmpeg
+│   ├── render-video.js              # Renderiza video com Remotion (qualidade profissional)
+│   ├── generate-image-kie.js        # Geracao de imagens via KIE API
+│   ├── generate-image-pollinations.js # Geracao de imagens via Pollinations
+│   ├── generate-audio.js            # Narracao via ElevenLabs
+│   ├── supabase-upload.js           # Upload para Supabase Storage
+│   ├── publish_now.js               # Publicacao generica em todas as plataformas
+│   ├── queues.js / redis.js         # Configuracao BullMQ + Redis
+│   └── payloads/                    # JSONs de campanha de exemplo
+│
+├── telegram/
+│   ├── bot.js                       # Comandos, fluxo, aprovacoes
+│   ├── session.js                   # Sessao por chat
+│   ├── formatter.js                 # Formatacao de mensagens
+│   ├── media.js                     # Envio de midia
+│   └── config.js                    # Configuracao
+│
+├── skills/                          # Specs dos agentes (SKILL.md cada)
+├── media/                           # Modulo multi-provider
+├── remotion-ad/                     # Projeto Remotion
+├── doc/                             # Documentacao
+├── .env.example                     # Template de variaveis
+└── CLAUDE.md                        # Documentacao tecnica da arquitetura
 ```
 
 ---
@@ -403,13 +405,13 @@ timesmkt3/
 | `/enviar <campanha> [tipo]` | Recebe arquivos (imagens, videos, audio, copy, tudo) |
 | `/modos [etapa] [humano\|agente\|auto]` | Configura modos de aprovacao |
 | `/rerun <campanha> [stage]` | Reprocessa stages (mostra config antes de rodar) |
-| `/loterun <c1,c2,...> <etapas>` | Rerun em sêÂ©rie para vêÂ¡rias campanhas |
+| `/loterun <c1,c2,...> <etapas>` | Rerun em série para várias campanhas |
 | `/continue <campanha>` | Continua campanha de onde parou |
 | `/cancel` | Cancela pipeline ativo |
 | `/aprovar` | Re-verifica aprovacoes pendentes |
 | `/lote` | Ajuda de lotes |
 | `/lotequick <ativos\|todos\|campanhas ...> [qtd] fonte <tipo> [modo <enxuto\|normal>]` | Batch quick |
-| `/lotecontinue <batch_id>` | Retoma lote apêÂ³s erro |
+| `/lotecontinue <batch_id>` | Retoma lote após erro |
 | `/import <campanhas> <origem>` | Copia assets para `imports/` |
 
 ### Painel de Briefing
@@ -418,7 +420,7 @@ Ao iniciar campanha, o bot mostra tabela de config:
 
 ```
 Config       Atual         Opcoes
-ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬
+──────────── ───────────── ─────────────
   Fonte imgs brand          brand / api / free / screenshot
   Provider   KIE            kie / pollinations
   Modelo     Z-Image        z-image / flux / flux-2 / seedream
@@ -426,7 +428,7 @@ Config       Atual         Opcoes
   Pro        nao            pro
   Narrador   rachel         rachel / bella / domi / antoni / josh / arnold
   Duracao    60s            30 / 60
-  Estilo     ARCKHÉ_hightech ARCKHÉ_hightech / 01_hero_film
+  Estilo     arckhe_hightech arckhe_hightech / 01_hero_film
   Dir.Foto   simples        simples / premium
   Scene plan simples        simples / premium
   Fundo quick escuro        escuro / blur
@@ -437,7 +439,7 @@ Config       Atual         Opcoes
 
 Digite o comando para alterar (ex: `pro`, `narrador bella`, `modelo flux`). `sim` para rodar, `nao` para cancelar.
 
-### /rerun ê¢â¬â Reprocessar Etapas
+### /rerun — Reprocessar Etapas
 
 ```bash
 /rerun c0038 3 pro              # refazer video pro
@@ -447,7 +449,7 @@ Digite o comando para alterar (ex: `pro`, `narrador bella`, `modelo flux`). `sim
 /rerun c0038 3 pro cleanall     # limpar tudo (plan+img+audio)
 ```
 
-### /lotequick ê¢â¬â Batch Quick
+### /lotequick — Batch Quick
 
 Comando:
 
@@ -466,20 +468,20 @@ Exemplos:
 
 Regras:
 
-- `ativos` usa apenas campanhas nêÂ£o arquivadas
+- `ativos` usa apenas campanhas não arquivadas
 - `todos` inclui arquivadas
-- `campanhas ...` e lista explêÂ­cita respeitam os IDs informados, mesmo se estiverem arquivados
-- `fonte solido #0D0D0D` gera slides tipogrêÂ¡ficos via `ad_creative_designer`; depois o `video_quick` usa esses PNGs
+- `campanhas ...` e lista explícita respeitam os IDs informados, mesmo se estiverem arquivados
+- `fonte solido #0D0D0D` gera slides tipográficos via `ad_creative_designer`; depois o `video_quick` usa esses PNGs
 - `modo enxuto` usa quick otimizado para lote
 - `modo normal` usa o quick completo
 - O lote grava manifesto e estado em `prj/<projeto>/imports/<batch>/`
-- Os vêÂ­deos finais continuam na campanha original e tambêÂ©m sêÂ£o copiados para `imports/<batch>/videos/`
+- Os vídeos finais continuam na campanha original e também são copiados para `imports/<batch>/videos/`
 
 Flags: `cleanplan`, `cleanimg`, `cleanaudio`, `cleanall`
 
-### /loterun ê¢â¬â Rerun em SêÂ©rie (mêÂºltiplas campanhas)
+### /loterun — Rerun em Série (múltiplas campanhas)
 
-Aplica a mesma operaêÂ§êÂ£o do `/rerun` em vêÂ¡rias campanhas, uma por vez. êÅ¡til para gerar vêÂ¡rios vêÂ­deos Pro, re-renderizar imagens em lote, ou refazer plataformas para muitas campanhas.
+Aplica a mesma operação do `/rerun` em várias campanhas, uma por vez. Útil para gerar vários vídeos Pro, re-renderizar imagens em lote, ou refazer plataformas para muitas campanhas.
 
 Comando:
 
@@ -500,11 +502,11 @@ Exemplos:
 
 Comportamento:
 
-- ConfirmaêÂ§êÂ£o `sim`/`nêÂ£o` antes de iniciar (mostra a lista de campanhas + config da primeira)
-- Roda **em sêÂ©rie** (uma por vez, aguarda a anterior terminar)
-- NotificaêÂ§êÂµes de progresso: `ê¢âÂ¶ N/total` / `ê¢Åâ¦ N/total` / `ê¢ÂÅ N/total`
-- Se uma falhar, **segue para a prêÂ³xima** por padrêÂ£o
-- Resumo no final: `Lote rerun concluêÂ­do ê¢â¬â X/Y OK. Falhas: ...`
+- Confirmação `sim`/`não` antes de iniciar (mostra a lista de campanhas + config da primeira)
+- Roda **em série** (uma por vez, aguarda a anterior terminar)
+- Notificações de progresso: `▶ N/total` / `✅ N/total` / `❌ N/total`
+- Se uma falhar, **segue para a próxima** por padrão
+- Resumo no final: `Lote rerun concluído — X/Y OK. Falhas: ...`
 
 Tambem e possivel ajustar a fonte antes de confirmar com `sim`:
 
@@ -517,8 +519,8 @@ sim
 Outros exemplos:
 
 ```text
-fonte pasta prj/ARCKHÉ/imgs/site
-fonte screenshot https://ARCKHÉ.com.br https://app.ARCKHÉ AI
+fonte pasta prj/arckhe/imgs/site
+fonte screenshot https://arckhe.com.br https://app.https://linnoff88-dev.github.io/arckhe-imkt4
 fonte brand
 ```
 
@@ -526,80 +528,80 @@ fonte brand
 
 ## Templates Standalone (Factory CLI)
 
-VêÂ­deos autorais ARCKHÉ gerados via scripts CLI dedicados ê¢â¬â **nêÂ£o passam pelo bot/pipeline**. Rodam diretos no terminal e usam config prêÂ³pria em `config/profissoes-30.js` (90 profissêÂµes cadastradas).
+Vídeos autorais ARCKHÉ AI gerados via scripts CLI dedicados — **não passam pelo bot/pipeline**. Rodam diretos no terminal e usam config própria em `config/profissoes-30.js` (90 profissões cadastradas).
 
-| Template | Script render | Formato | DuraêÂ§êÂ£o | Mensagem |
+| Template | Script render | Formato | Duração | Mensagem |
 |---|---|---|---|---|
-| **CriaProf** | `render-criaprof.js <slug>` | 1:1 1080êâ1080 | 45s | Jornada infêÂ¢ncia ê¢â â profissional ("desde crianêÂ§a ela sabia") |
-| **GERTRAN** | `render-gertran.js <slug>` | 9:16 1080êâ1920 | 31s | "VocêÂª sempre se adaptou. FaêÂ§a de novo com IA." (pêÂºblico 35+) |
-| **CriaProf-CTA** | `render-criaprof-cta-916.js <slug> <prof\|generic>` | 9:16 1080êâ1920 | 37s | Hook forte 0-3s + jornada + CTA pesado 33-37s |
+| **CriaProf** | `render-criaprof.js <slug>` | 1:1 1080×1080 | 45s | Jornada infância → profissional ("desde criança ela sabia") |
+| **GERTRAN** | `render-gertran.js <slug>` | 9:16 1080×1920 | 31s | "Você sempre se adaptou. Faça de novo com IA." (público 35+) |
+| **CriaProf-CTA** | `render-criaprof-cta-916.js <slug> <prof\|generic>` | 9:16 1080×1920 | 37s | Hook forte 0-3s + jornada + CTA pesado 33-37s |
 
 ### Como rodar
 
-**Uma profissêÂ£o (ambos templates antigos):**
+**Uma profissão (ambos templates antigos):**
 ```bash
 node batch-profissoes.js fisioterapeuta
 ```
-Pipeline completo (~3.4 min): gen imgs (50 CriaProf + 20 nostalgia GERTRAN) ê¢â â TTS Chatterbox bella ê¢â â Whisper word-level ê¢â â render dos 2 vêÂ­deos.
+Pipeline completo (~3.4 min): gen imgs (50 CriaProf + 20 nostalgia GERTRAN) → TTS Chatterbox bella → Whisper word-level → render dos 2 vídeos.
 
 **Lote (criaprof + gertran):**
 ```bash
 node batch-profissoes.js all                    # todas 90
-node batch-profissoes.js new                    # sêÂ³ faltantes
+node batch-profissoes.js new                    # só faltantes
 node batch-profissoes.js fisio,medica,dentista  # CSV
 ```
 
-**CriaProf-CTA (3êÂº template, 9:16 com hook + CTA):**
+**CriaProf-CTA (3º template, 9:16 com hook + CTA):**
 ```bash
 node batch-criaprof-cta.js <slug>              # gera ambas variantes (prof + generic)
-node batch-criaprof-cta.js all                 # 90 êâ 2 = 180 vêÂ­deos
+node batch-criaprof-cta.js all                 # 90 × 2 = 180 vídeos
 ```
 Variantes:
-- `prof` ê¢â¬â hook customizado por profissêÂ£o (`FISIOTERAPIA / MUDOU. E AGORA?`)
-- `generic` ê¢â¬â hook genêÂ©rico (`SUA PROFISSêÆO / MUDOU. E AGORA?`)
+- `prof` — hook customizado por profissão (`FISIOTERAPIA / MUDOU. E AGORA?`)
+- `generic` — hook genérico (`SUA PROFISSÃO / MUDOU. E AGORA?`)
 
-Reaproveita as 50 imgs CriaProf existentes; gera narraêÂ§êÂ£o nova com prefix `"A {profissêÂ£o} mudou. E agora?"` entrando forte em t=0.
+Reaproveita as 50 imgs CriaProf existentes; gera narração nova com prefix `"A {profissão} mudou. E agora?"` entrando forte em t=0.
 
 **CriaProf-CTA com A/B testing narrativo (v1-v5):**
 ```bash
-# Gerar TTS + whisper para uma profissêÂ£o em 5 estilos êâ 2 variantes
+# Gerar TTS + whisper para uma profissão em 5 estilos × 2 variantes
 node gen-narrations-multi.js fisioterapeuta
 
-# Renderizar versêÂ£o especêÂ­fica
+# Renderizar versão específica
 node render-criaprof-cta-916.js fisioterapeuta prof 3
-# ê¢â â prj/ARCKHÉ/videos/criaprof-cta-916/.../fisioterapeuta-cta-prof-v3-32s.mp4
+# → prj/arckhe/videos/criaprof-cta-916/.../fisioterapeuta-cta-prof-v3-32s.mp4
 ```
 
-6 estilos narrativos para audience self-select ê¢â¬â o hook êÂ© sempre `"{PROFISSêÆO} MUDOU. E AGORA?"`:
+6 estilos narrativos para audience self-select — o hook é sempre `"{PROFISSÃO} MUDOU. E AGORA?"`:
 
-| VersêÂ£o | Estilo | Abertura | Trilha |
+| Versão | Estilo | Abertura | Trilha |
 |---|---|---|---|
-| v0 | Original cronolêÂ³gica | narraêÂ§êÂ£o padrêÂ£o criaprof | pad ambient (freesound 569920) |
-| v1 | MemêÂ³ria nostêÂ¡lgica | "VocêÂª lembra quando tudo era manual?" | violêÂ£o fingerpicking acêÂºstico (CC0) |
-| v2 | Confidente conversacional | "Lembra como tudo era diferente quando vocêÂª comeêÂ§ou?" | lo-fi jazz warm (CC0) |
-| v3 | ProvocaêÂ§êÂ£o direta | "Pensa rêÂ¡pido: quantas vezes essa profissêÂ£o mudou?" | percussêÂ£o cARCKHÉtic build (CC-BY) |
-| v4 | Intimista contagem | "VocêÂª consegue lembrar quantas vezes essa profissêÂ£o se reinventou?" | orchestral warm strings (CC-BY) |
-| v5 | RevelaêÂ§êÂ£o | "E se eu te disser que vocêÂª jêÂ¡ viveu isso antes?" | bgm_v1 cARCKHÉtogrêÂ¡fico |
+| v0 | Original cronológica | narração padrão criaprof | pad ambient (freesound 569920) |
+| v1 | Memória nostálgica | "Você lembra quando tudo era manual?" | violão fingerpicking acústico (CC0) |
+| v2 | Confidente conversacional | "Lembra como tudo era diferente quando você começou?" | lo-fi jazz warm (CC0) |
+| v3 | Provocação direta | "Pensa rápido: quantas vezes essa profissão mudou?" | percussão carckhetic build (CC-BY) |
+| v4 | Intimista contagem | "Você consegue lembrar quantas vezes essa profissão se reinventou?" | orchestral warm strings (CC-BY) |
+| v5 | Revelação | "E se eu te disser que você já viveu isso antes?" | bgm_v1 carckhetográfico |
 
-As narraêÂ§êÂµes v1-v5 sêÂ£o geradas via template engine por categoria de profissêÂ£o (`config/profissoes-narrations-multi.js` ê¢â¬â `getNarration(slug, version)`). A trilha muda automaticamente por versêÂ£o via `getMusicForVariantAndVersion(variant, version)`.
+As narrações v1-v5 são geradas via template engine por categoria de profissão (`config/profissoes-narrations-multi.js` — `getNarration(slug, version)`). A trilha muda automaticamente por versão via `getMusicForVariantAndVersion(variant, version)`.
 
-Nomenclatura dos arquivos com versêÂ£o: `<slug>-cta-<variant>-v<N>-<dur>s.mp4`.
-DistribuiêÂ§êÂ£o planejada: YouTube Shorts ê¢â¬â audience self-select por estilo de narrativa.
+Nomenclatura dos arquivos com versão: `<slug>-cta-<variant>-v<N>-<dur>s.mp4`.
+Distribuição planejada: YouTube Shorts — audience self-select por estilo de narrativa.
 
 ### Outputs
 
 ```
-prj/ARCKHÉ/videos/criaprof/<slug>_<date>/video/<slug>-30s.mp4
-prj/ARCKHÉ/videos/gertran/<slug>_<date>/video/gertran-<slug>-31s.mp4
-prj/ARCKHÉ/videos/criaprof-cta-916/<slug>_<date>/video/<slug>-cta-{prof|generic}-37s.mp4
-prj/ARCKHÉ/videos/criaprof-cta-916/<slug>_<date>/video/<slug>-cta-{prof|generic}-v{1-5}-<dur>s.mp4
+prj/arckhe/videos/criaprof/<slug>_<date>/video/<slug>-30s.mp4
+prj/arckhe/videos/gertran/<slug>_<date>/video/gertran-<slug>-31s.mp4
+prj/arckhe/videos/criaprof-cta-916/<slug>_<date>/video/<slug>-cta-{prof|generic}-37s.mp4
+prj/arckhe/videos/criaprof-cta-916/<slug>_<date>/video/<slug>-cta-{prof|generic}-v{1-5}-<dur>s.mp4
 ```
 
-### Adicionar nova profissêÂ£o
+### Adicionar nova profissão
 
-Editar `config/profissoes-30.js` (ou `profissoes-extras.js` / `profissoes-extras-3.js`) com slug + character + props + narraêÂ§êÂµes + hook + nostalgia. Para CTA-916, adicionar mapping em `config/profissoes-cta.js` (`noun` + `prefix`).
+Editar `config/profissoes-30.js` (ou `profissoes-extras.js` / `profissoes-extras-3.js`) com slug + character + props + narrações + hook + nostalgia. Para CTA-916, adicionar mapping em `config/profissoes-cta.js` (`noun` + `prefix`).
 
-> **Estes templates nêÂ£o estêÂ£o integrados ao bot Telegram.** Para vêÂ­deos via bot use o pipeline normal (`/campanha`) com `worker-video-quick.js` / `worker-video-pro.js`.
+> **Estes templates não estão integrados ao bot Telegram.** Para vídeos via bot use o pipeline normal (`/campanha`) com `worker-video-quick.js` / `worker-video-pro.js`.
 
 ---
 
@@ -696,27 +698,27 @@ Teste simples do fluxo com fallback de pesquisa:
 /campanha teste_local --platforms instagram --images 2 --videos 0 --img-source brand --skip-research
 ```
 
-Quando o bot enviar a confirmaêÂ§êÂ£o, responder:
+Quando o bot enviar a confirmação, responder:
 
 ```text
 sim
 ```
 
 Validar:
-- stage 1 avanêÂ§a mesmo com `skip_research`
+- stage 1 avança mesmo com `skip_research`
 - o sistema gera `research_results.json` e `creative_brief.json` simulados
 - a campanha segue para imagens sem travar no monitor
 
-Teste mais forte para validar mêÂºltiplos skips:
+Teste mais forte para validar múltiplos skips:
 
 ```text
 /campanha teste_skips --platforms instagram,threads --images 2 --videos 1 --skip-research --skip-image
 ```
 
 Validar:
-- stage 1 nêÂ£o trava
+- stage 1 não trava
 - stage 2 gera fallback de `skip_image`
-- `video_quick` nêÂ£o roda sem `ads` reais
+- `video_quick` não roda sem `ads` reais
 - plataformas continuam com os artefatos simulados
 
 Para acompanhar localmente:
@@ -734,9 +736,9 @@ Teste do lote quick:
 
 Validar:
 - o bot mostra `Modo: enxuto`
-- campanhas explêÂ­citas sêÂ£o respeitadas
+- campanhas explícitas são respeitadas
 - no `solid`, o `Ad Creative Designer` roda antes do `Video Quick`
-- o manifesto do lote êÂ© salvo em `imports/` com `command_text`, `quick_mode`, `source_spec` e `selected_campaigns`
+- o manifesto do lote é salvo em `imports/` com `command_text`, `quick_mode`, `source_spec` e `selected_campaigns`
 
 ### 5.1 Timeout de aprovacao e retomada
 
@@ -771,10 +773,10 @@ node pipeline/orchestrator.js --file pipeline/payloads/coldbrew_demo.json
 
 ```bash
 # Dry run (sem publicar de verdade)
-node pipeline/publish_now.js prj/ARCKHÉ/outputs/pascoa_2026-04-20 --dry-run
+node pipeline/publish_now.js prj/arckhe/outputs/pascoa_2026-04-20 --dry-run
 
 # Publicar
-node pipeline/publish_now.js prj/ARCKHÉ/outputs/pascoa_2026-04-20
+node pipeline/publish_now.js prj/arckhe/outputs/pascoa_2026-04-20
 ```
 
 ### 7. Ver providers ativos
@@ -803,12 +805,12 @@ npm run media:status
 
 ## Roadmap v5
 
-- ~~Fila multi-campanha por chat no Telegram~~ ê¢â¬â entregue parcialmente via `/loterun` (sêÂ©rie) e `/lotequick` (batch quick). Falta: fila realmente paralela entre chats.
+- ~~Fila multi-campanha por chat no Telegram~~ — entregue parcialmente via `/loterun` (série) e `/lotequick` (batch quick). Falta: fila realmente paralela entre chats.
 - Status por campanha: `/status` listando mais de uma campanha ativa ou enfileirada no mesmo chat.
-- AprovaêÂ§êÂµes por campanha: respostas de aprovacao, `/continue`, `/rerun` e `/cancel` sempre vinculadas explicitamente a uma campanha, sem confundir contextos.
+- Aprovações por campanha: respostas de aprovacao, `/continue`, `/rerun` e `/cancel` sempre vinculadas explicitamente a uma campanha, sem confundir contextos.
 - Publicacao em fila de producao para clips `yt-pub-lives`: permitir enfileirar clips para processamento e publicacao ordenada nesse destino.
 - Suporte a OpenRouter no v5: permitir usar OpenRouter no lugar do Claude para os agentes do pipeline (sem mexer no v4), habilitando `/model` com aliases `qwen36`, `qwen35` e `qwen25` e apontando para o `OPENROUTER_BASE_URL`/`OPENROUTER_API_KEY` configurados no `.env`.
-- Garantia de êÂ¡udio em Stage 3: renderizadores quick/pro vêÂ£o falhar explicitamente quando a narraêÂ§êÂ£o exigida estiver ausente para que o bot reporte o erro em vez de entregar vêÂ­deos silenciosos.
+- Garantia de áudio em Stage 3: renderizadores quick/pro vão falhar explicitamente quando a narração exigida estiver ausente para que o bot reporte o erro em vez de entregar vídeos silenciosos.
 
 ---
 
@@ -816,17 +818,13 @@ npm run media:status
 
 | Documento | Conteudo |
 |---|---|
-| **[doc/sistema.md](doc/sistema.md)** | **VisêÂ£o geral pêÂºblica ê¢â¬â comece por aqui** |
-| [CLAUDE.md](CLAUDE.md) | Arquitetura tecnica completa + versionamento + operaêÂ§êÂ£o |
+| **[doc/sistema.md](doc/sistema.md)** | **Visão geral pública — comece por aqui** |
+| [CLAUDE.md](CLAUDE.md) | Arquitetura tecnica completa + versionamento + operação |
 | [doc/resumo-projeto.md](doc/resumo-projeto.md) | Resumo do projeto |
 | [doc/pipeline-aprovacoes.md](doc/pipeline-aprovacoes.md) | Pipeline e fluxo de aprovacoes |
 | [doc/agentes-criacao.md](doc/agentes-criacao.md) | Agentes de criacao (stages 1-3) |
 | [doc/agentes-distribuicao.md](doc/agentes-distribuicao.md) | Agentes de plataforma e distribuicao (stages 4-5) |
-| [doc/video-pro-pipeline-completo.md](doc/video-pro-pipeline-completo.md) | Video Pro ê¢â¬â pipeline completo |
-| [doc/import-worker-campanhas.md](doc/import-worker-campanhas.md) | Comando `/import` ê¢â¬â lotes de assets |
-| [doc/modulos.md](doc/modulos.md) | Mapa de todos os mêÂ³dulos (`pipeline/` e `skills/`) |
-| [skills/video-art-direction/SKILL.md](skills/video-art-direction/SKILL.md) | Video Art Direction ê¢â¬â 12 presets de estilo visual |
-
----
-
-Projeto  - ARCKHÉe
+| [doc/video-pro-pipeline-completo.md](doc/video-pro-pipeline-completo.md) | Video Pro — pipeline completo |
+| [doc/import-worker-campanhas.md](doc/import-worker-campanhas.md) | Comando `/import` — lotes de assets |
+| [doc/modulos.md](doc/modulos.md) | Mapa de todos os módulos (`pipeline/` e `skills/`) |
+| [skills/video-art-direction/SKILL.md](skills/video-art-direction/SKILL.md) | Video Art Direction — 12 presets de estilo visual |
