@@ -30,7 +30,7 @@ O sistema pesquisa, cria narrativa, gera imagens, produz videos, adapta copy par
 ├─────────────────────────────────────────────────────────┤
 │  STAGE 3 — Video                                        │
 │  Quick: slideshow 10-20s (sempre roda)                  │
-│  Pro: 30-70s carckhetografico (sob demanda)              │
+│  Pro: 30-70s cinematografico (sob demanda)              │
 │    Narracao → Photography Dir → Scene Plan → Render     │
 │  [APROVACAO]                                            │
 ├─────────────────────────────────────────────────────────┤
@@ -579,9 +579,9 @@ node render-criaprof-cta-916.js fisioterapeuta prof 3
 | v0 | Original cronológica | narração padrão criaprof | pad ambient (freesound 569920) |
 | v1 | Memória nostálgica | "Você lembra quando tudo era manual?" | violão fingerpicking acústico (CC0) |
 | v2 | Confidente conversacional | "Lembra como tudo era diferente quando você começou?" | lo-fi jazz warm (CC0) |
-| v3 | Provocação direta | "Pensa rápido: quantas vezes essa profissão mudou?" | percussão carckhetic build (CC-BY) |
+| v3 | Provocação direta | "Pensa rápido: quantas vezes essa profissão mudou?" | percussão cinematic build (CC-BY) |
 | v4 | Intimista contagem | "Você consegue lembrar quantas vezes essa profissão se reinventou?" | orchestral warm strings (CC-BY) |
-| v5 | Revelação | "E se eu te disser que você já viveu isso antes?" | bgm_v1 carckhetográfico |
+| v5 | Revelação | "E se eu te disser que você já viveu isso antes?" | bgm_v1 cinematográfico |
 
 As narrações v1-v5 são geradas via template engine por categoria de profissão (`config/profissoes-narrations-multi.js` — `getNarration(slug, version)`). A trilha muda automaticamente por versão via `getMusicForVariantAndVersion(variant, version)`.
 

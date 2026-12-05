@@ -462,7 +462,7 @@ body{width:1080px;height:1080px;overflow:hidden;background:${B.dark};font-family
 <div class="content">
   <div class="logo">ARCKHÉ<span class="dot">.</span></div>
   <h1 class="headline">Comece<br><span class="now">agora.</span></h1>
-  <div class="url">ARCKHÉ AI</div>
+  <div class="url">Arckhé</div>
   <div class="cta-btn">Acessar Grátis</div>
   <div class="free-badge">100% gratuito · Sem cartêo de crédito</div>
 </div>

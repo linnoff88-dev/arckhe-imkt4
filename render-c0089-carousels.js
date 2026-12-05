@@ -518,7 +518,7 @@ function slide10() {
 <div class="content" style="justify-content: flex-end; gap: 22px; padding-bottom: 96px;">
   <div class="badge fu" style="background: rgba(0,255,136,0.12); border: 1.5px solid rgba(0,255,136,0.5); color: #00FF88; align-self: flex-start; animation-delay:0s; font-size: 24px;">🚀 COMECE AGORA</div>
   <div class="cta-tagline fu" style="animation-delay:0.1s;">Trilha completa. 100% gratuita. Sem truques.</div>
-  <div class="brand-url fu" style="animation-delay:0.15s;">ARCKHÉ AI</div>
+  <div class="brand-url fu" style="animation-delay:0.15s;">Arckhé</div>
   <div class="cta-btn si" style="animation-delay:0.25s;">Acesse grátis →</div>
   <div class="free-detail fu" style="animation-delay:0.3s;">Vibe Coding · Claude Code · IA Generativa · em PT-BR</div>
   <div class="cta-social fu" style="animation-delay:0.35s;">Siga @ARCKHÉ.tds para mais conteúdo</div>

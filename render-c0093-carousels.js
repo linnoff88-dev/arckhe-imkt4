@@ -67,7 +67,7 @@ function slide01() {
     </div>
     <!-- bottom brand -->
     <div style="display:flex;justify-content:space-between;align-items:flex-end;">
-      <span style="font-size:20px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.15em;">ARCKHÉ AI</span>
+      <span style="font-size:20px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.15em;">Arckhé</span>
       <span style="font-size:16px;font-weight:500;color:rgba(255,255,255,0.25);letter-spacing:0.1em;">01 / 15</span>
     </div>
   </div>
@@ -100,7 +100,7 @@ function slide02() {
     <p style="font-size:22px;font-weight:400;line-height:1.6;color:rgba(255,255,255,0.4);max-width:460px;margin-top:20px;">
       Você busca informações que confirmam o que já acredita — e ignora o restante.
     </p>
-    <div style="margin-top:60px;font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</div>
+    <div style="margin-top:60px;font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</div>
   </div>
 </div>`);
 }
@@ -145,7 +145,7 @@ function slide03() {
     </div>
     <!-- bottom -->
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:28px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">03 / 15</span>
     </div>
   </div>
@@ -173,7 +173,7 @@ function slide04() {
       Começa depois que o viés já contaminou tudo.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:52px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">04 / 15</span>
     </div>
   </div>
@@ -208,7 +208,7 @@ function slide05() {
       Vem antes de qualquer chapéu.<br>Nenhum livro cobre isso.<br>Nenhum concorrente entrega.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:56px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">05 / 15</span>
     </div>
   </div>
@@ -320,7 +320,7 @@ function slide08() {
       Edward de Bono criou os chapéus.<br>O ARCKHÉ AI ensina o passo que faltava.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:44px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">08 / 15</span>
     </div>
   </div>
@@ -386,7 +386,7 @@ function slide10() {
       Tudo no meio é estrutura. O Azul é o maestro<br>que abre e fecha o processo — e quase ninguém explica por quê.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:40px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">10 / 15</span>
     </div>
   </div>
@@ -443,7 +443,7 @@ function slide12() {
       Decisêo sem conflito.<br>Todos pensando na mesma direçêo —<br>de modos diferentes.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:56px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">12 / 15</span>
     </div>
   </div>
@@ -473,7 +473,7 @@ function slide13() {
       A diferença entre decidir bem e decidir mal<br>é um processo — nêo experiência, nêo intuiçêo.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:44px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">13 / 15</span>
     </div>
   </div>
@@ -508,7 +508,7 @@ function slide14() {
       Com Anti-Âncora, variantes de conflito interpessoal, pre-mortem, e UMA recomendaçêo final + Plano B.
     </p>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:40px;">
-      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">ARCKHÉ AI</span>
+      <span style="font-size:15px;font-weight:600;color:rgba(255,255,255,0.2);letter-spacing:0.12em;">Arckhé</span>
       <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.2);">14 / 15</span>
     </div>
   </div>
@@ -547,7 +547,7 @@ function slide15() {
       <span style="font-size:20px;">→</span>
     </a>
     <!-- URL -->
-    <div style="margin-top:28px;font-size:22px;font-weight:600;color:rgba(255,255,255,0.45);letter-spacing:0.08em;animation:fadeIn 0.5s 0.4s both;">ARCKHÉ AI</div>
+    <div style="margin-top:28px;font-size:22px;font-weight:600;color:rgba(255,255,255,0.45);letter-spacing:0.08em;animation:fadeIn 0.5s 0.4s both;">Arckhé</div>
   </div>
 </div>`);
 }

@@ -72,7 +72,7 @@ function slide01() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -103,7 +103,7 @@ function slide02() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -129,7 +129,7 @@ function slide03() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -159,7 +159,7 @@ function slide04() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -196,7 +196,7 @@ function slide05() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -229,7 +229,7 @@ function slide06() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -255,7 +255,7 @@ function slide07() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -283,7 +283,7 @@ function slide08() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -308,7 +308,7 @@ function slide09() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -342,7 +342,7 @@ function slide10() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -367,7 +367,7 @@ function slide11() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -399,7 +399,7 @@ function slide12() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -426,7 +426,7 @@ function slide13() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -465,7 +465,7 @@ function slide14() {
 </div>
 <div class="brand-bar">
   <span class="tag">@ARCKHÉ.tds</span>
-  <span class="url">ARCKHÉ AI</span>
+  <span class="url">Arckhé</span>
 </div>
 </div></body></html>`;
 }
@@ -486,7 +486,7 @@ function slide15() {
 <div class="vignette"></div>
 <div class="overlay"></div>
 <div class="content">
-  <div class="brand-name">ARCKHÉ AI</div>
+  <div class="brand-name">Arckhé</div>
   <div class="brand-sub">Educaçêo em IA para saúde &amp; fitness</div>
   <div class="divider"></div>
   <div class="tagline">Trilha completa. 100% gratuita.<br>Sem truques.</div>

@@ -437,7 +437,7 @@ function renderCadastros() {
         `).join('')}
       </div>
       <form class="reg-add-form" data-action="cad-add" data-group="video_templates" data-key="">
-        <input class="reg-add-input" id="cadTplValue" placeholder="value (ex: cARCKHÉtic)" required style="width:140px">
+        <input class="reg-add-input" id="cadTplValue" placeholder="value (ex: cinematic)" required style="width:140px">
         <input class="reg-add-input" id="cadTplLabel" placeholder="label (ex: Cinemático)" required style="width:150px">
         <button type="submit" class="button ghost" style="min-height:32px;padding:4px 10px;font-size:12px">+ Adicionar</button>
       </form>

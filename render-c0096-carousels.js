@@ -1,7 +1,7 @@
 /**
  * Render Carousels — c0096-mudanca_paradigma_jarvis_llm
  * Campanha: O Fim do If/Else — O Paradigma Jarvis
- * 5 slides 1080×1080, dark-tech, cARCKHÉtic
+ * 5 slides 1080×1080, dark-tech, cinematic
  */
 
 const { chromium } = require('playwright');
@@ -79,7 +79,7 @@ const slides = [
   <!-- Background image -->
   <img src="${fileUrl(imgPath(1))}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(0.55) contrast(1.15) saturate(1.25);" />
 
-  <!-- CARCKHÉtic overlay -->
+  <!-- Cinematic overlay -->
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.65) 0%,rgba(13,0,26,0.2) 45%,rgba(0,0,0,0.85) 100%);"></div>
 
   <!-- Top accent bar -->

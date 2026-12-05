@@ -181,7 +181,7 @@ ${BASE_CSS}
     <div class="eyebrow">Dia das Mêes 2026</div>
     <div class="pre-head">Honre ela evoluindo.</div>
     <div class="divider"></div>
-    <div class="brand-hero">ARCKHÉ AI</div>
+    <div class="brand-hero">Arckhé</div>
     <div class="tagline">Evoluçêo. Formaçêo. Comunidade.</div>
     <div class="cta-pill">Acesse → ARCKHÉ.vip</div>
     <div class="url-hint">ARCKHÉ.vip</div>

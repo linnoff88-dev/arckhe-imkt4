@@ -38,7 +38,7 @@ function shell(slideNum, bgImage, overlayStyle, innerContent, extra = '') {
 <div class="wrap">
   <img class="bg" src="file://${bgImage}">
   <div class="overlay" style="${overlayStyle}"></div>
-  <div class="brand-mark"><div class="brand-dot"></div><div class="brand-name">ARCKHÉ AI</div></div>
+  <div class="brand-mark"><div class="brand-dot"></div><div class="brand-name">Arckhé</div></div>
   <div class="slide-num">${String(slideNum).padStart(2,'0')} / 15</div>
   <div class="content">${innerContent}</div>
 </div></body></html>`;
@@ -125,7 +125,7 @@ function agentSlide(num, imgNum, agentNum, agentColor, title, description, icon)
   </div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8">${FONTS}<style>${BASE_CSS}${extra}</style></head><body>
 <div class="wrap">
-  <div class="brand-mark"><div class="brand-dot"></div><div class="brand-name">ARCKHÉ AI</div></div>
+  <div class="brand-mark"><div class="brand-dot"></div><div class="brand-name">Arckhé</div></div>
   <div class="slide-num">${String(num).padStart(2,'0')} / 15</div>
   <div class="content" style="padding:0">${inner}</div>
 </div></body></html>`;

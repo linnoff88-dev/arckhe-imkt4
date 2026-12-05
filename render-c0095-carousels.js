@@ -407,7 +407,7 @@ function s15() {
       <div class="divider"></div>
       <div class="sub">O guia que transforma turistas em quem realmente conhece Gramado e Canela.</div>
       <div class="cta-btn">🔗 Link na Bio</div>
-      <div class="brand-url"><em>ARCKHÉ AI</em></div>
+      <div class="brand-url"><em>Arckhé</em></div>
       <div class="handle">@ARCKHÉ.tds</div>
     </div>
   `);
