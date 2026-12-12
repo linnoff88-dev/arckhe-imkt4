@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/guarda-florestal_2026-04-23/imgs/cena24-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian man with weathered tan skin, short dark hair under ranger hat, ...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian man with weathered tan skin, short dark hair under ranger hat, ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/guarda-florestal_2026-04-23/imgs/cena24-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of brazilian national forest ranger station bathed in golden-hour window light, equipment arranged, ...
+[ARCKHÉimg] prompt: Wide cinematic shot of brazilian national forest ranger station bathed in golden-hour window light, equipment arranged, ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/guarda-florestal_2026-04-23/imgs/cena25-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian man with weathered tan skin, short dark hair under ranger hat, sharp observant...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian man with weathered tan skin, short dark hair under ranger hat, sharp observant...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/guarda-florestal_2026-04-23/imgs/cena25-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [criaprof:guarda-florestal] ✅ 50/50 em 109.7s (fails=0)
@@ -212,27 +212,27 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s brazilian ranger station with paper map, compass and binoculars, shot on 35mm film, cARCKHÉtic grading,...
+[ARCKHÉimg] prompt: Close-up of 1980s brazilian ranger station with paper map, compass and binoculars, shot on 35mm film, cinematic grading,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost01.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian ranger uniform with badges on a hook in a forest cabin, shot on 35mm film, cARCKHÉtic grading, warm tun...
+[ARCKHÉimg] prompt: Vintage brazilian ranger uniform with badges on a hook in a forest cabin, shot on 35mm film, cinematic grading, warm tun...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost02.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Old brazilian forest species guide open on a wooden table, shot on 35mm film, cARCKHÉtic grading, warm tungsten light, fi...
+[ARCKHÉimg] prompt: Old brazilian forest species guide open on a wooden table, shot on 35mm film, cinematic grading, warm tungsten light, fi...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost03.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s ranger station with a desktop computer running GIS forest software, cARCKHÉtic, shallow depth of field, natur...
+[ARCKHÉimg] prompt: Early 2000s ranger station with a desktop computer running GIS forest software, cinematic, shallow depth of field, natur...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone showing a forest-fire reporting app in a brazilian forest, cARCKHÉtic, shallow depth of field, natural light...
+[ARCKHÉimg] prompt: A smartphone showing a forest-fire reporting app in a brazilian forest, cinematic, shallow depth of field, natural light...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost05.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a camera-trap unit mounted on a tree in the brazilian forest, cARCKHÉtic, shallow depth of field, natural lig...
+[ARCKHÉimg] prompt: Close-up of a camera-trap unit mounted on a tree in the brazilian forest, cinematic, shallow depth of field, natural lig...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost06.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 7/20 ── nost07.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -244,7 +244,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost08.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian forest ranger station integrating tradition and AI, neo-noir clinical lighting...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian forest ranger station integrating tradition and AI, neo-noir clinical lighting...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost09.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,11 +252,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost10.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost11.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage binoculars, compass, paper map and radio on a wooden surface, 1980s domestic warmth, shot on 35mm film, cARCKHÉti...
+[ARCKHÉimg] prompt: Vintage binoculars, compass, paper map and radio on a wooden surface, 1980s domestic warmth, shot on 35mm film, cinemati...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost12.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -268,7 +268,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost14.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote wildfire coordination session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth of...
+[ARCKHÉimg] prompt: A laptop showing a remote wildfire coordination session, 2020-era improvised home workspace, cinematic, shallow depth of...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost15.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost17.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian national forest ranger station integrating classic expertise and AI technology...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian national forest ranger station integrating classic expertise and AI technology...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost18.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/guarda-florestal_2026-04-23/imgs/nost20.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:guarda-florestal] ✅ 20/20 em 43.8s (fails=0)

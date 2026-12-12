@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/farmaceutica_2026-04-23/imgs/cena14-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: modern brazilian pharmacy set up for a patient counseling, chairs or bed positioned, natural light, cARCKHÉtic, shallow d...
+[ARCKHÉimg] prompt: modern brazilian pharmacy set up for a patient counseling, chairs or bed positioned, natural light, cinematic, shallow d...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/farmaceutica_2026-04-23/imgs/cena15-ini.png  (server=2.15s wall=2.3s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/farmaceutica_2026-04-23/imgs/cena24-ini.png  (server=2.14s wall=2.3s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian woman with warm light skin, dark brown hair, clear focused eyes...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian woman with warm light skin, dark brown hair, clear focused eyes...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/farmaceutica_2026-04-23/imgs/cena24-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of modern brazilian pharmacy bathed in golden-hour window light, equipment arranged, sense of legacy...
+[ARCKHÉimg] prompt: Wide cinematic shot of modern brazilian pharmacy bathed in golden-hour window light, equipment arranged, sense of legacy...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/farmaceutica_2026-04-23/imgs/cena25-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian woman with warm light skin, dark brown hair, clear focused eyes, calm precise ...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian woman with warm light skin, dark brown hair, clear focused eyes, calm precise ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/farmaceutica_2026-04-23/imgs/cena25-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 
 [criaprof:farmaceutica] ✅ 50/50 em 111.2s (fails=0)
@@ -212,35 +212,35 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a 1980s hand-written pharmacy prescription on carbon paper, shot on 35mm film, cARCKHÉtic grading, warm tungs...
+[ARCKHÉimg] prompt: Close-up of a 1980s hand-written pharmacy prescription on carbon paper, shot on 35mm film, cinematic grading, warm tungs...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost01.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian pharmacy shelves with glass bottles and hand-labeled jars, shot on 35mm film, cARCKHÉtic grading, warm ...
+[ARCKHÉimg] prompt: Vintage brazilian pharmacy shelves with glass bottles and hand-labeled jars, shot on 35mm film, cinematic grading, warm ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost02.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Old brass apothecary scale with small weights on a wooden counter, shot on 35mm film, cARCKHÉtic grading, warm tungsten l...
+[ARCKHÉimg] prompt: Old brass apothecary scale with small weights on a wooden counter, shot on 35mm film, cinematic grading, warm tungsten l...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost03.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A mortar and pestle on a 1980s pharmacy counter, soft tungsten light, shot on 35mm film, cARCKHÉtic grading, warm tungste...
+[ARCKHÉimg] prompt: A mortar and pestle on a 1980s pharmacy counter, soft tungsten light, shot on 35mm film, cinematic grading, warm tungste...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s pharmacy with a desktop computer showing inventory management software, cARCKHÉtic, shallow depth of field, n...
+[ARCKHÉimg] prompt: Early 2000s pharmacy with a desktop computer showing inventory management software, cinematic, shallow depth of field, n...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost05.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a barcode scanner reading a medication box in a 2000s pharmacy, cARCKHÉtic, shallow depth of field, natural l...
+[ARCKHÉimg] prompt: Close-up of a barcode scanner reading a medication box in a 2000s pharmacy, cinematic, shallow depth of field, natural l...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost06.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 7/20 ── nost07.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone running a drug-interaction lookup app next to medication boxes, cARCKHÉtic, shallow depth of field, natural ...
+[ARCKHÉimg] prompt: A smartphone running a drug-interaction lookup app next to medication boxes, cinematic, shallow depth of field, natural ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost07.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 8/20 ── nost08.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a laptop showing a telepharmacy video consultation, cARCKHÉtic, shallow depth of field, natural light, editor...
+[ARCKHÉimg] prompt: Close-up of a laptop showing a telepharmacy video consultation, cinematic, shallow depth of field, natural light, editor...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost08.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -256,7 +256,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost11.png  (server=2.15s wall=2.3s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern pharmacy with integrated AI displays and warm lighting, neo-noir clinical lighting, soft...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern pharmacy with integrated AI displays and warm lighting, neo-noir clinical lighting, soft...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost12.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -268,7 +268,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost14.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a telepharmacy consultation session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth of fi...
+[ARCKHÉimg] prompt: A laptop showing a telepharmacy consultation session, 2020-era improvised home workspace, cinematic, shallow depth of fi...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost15.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost17.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern modern brazilian pharmacy integrating classic expertise and AI technology, neo-noir clin...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern modern brazilian pharmacy integrating classic expertise and AI technology, neo-noir clin...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost18.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/farmaceutica_2026-04-23/imgs/nost20.png  (server=2.14s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:farmaceutica] ✅ 20/20 em 44.2s (fails=0)

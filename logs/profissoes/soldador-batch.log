@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena14-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: brazilian welding workshop set up for a industrial commission, chairs or bed positioned, natural light, cARCKHÉtic, shall...
+[ARCKHÉimg] prompt: brazilian welding workshop set up for a industrial commission, chairs or bed positioned, natural light, cinematic, shall...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena15-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -141,7 +141,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena17-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 35/50 ── cena18-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: brazilian welding workshop with a tripod smartphone set up for welding tutorial short video, ring light visible, cARCKHÉt...
+[ARCKHÉimg] prompt: brazilian welding workshop with a tripod smartphone set up for welding tutorial short video, ring light visible, cinemat...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena18-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 36/50 ── cena18-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena24-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian man with warm tan skin, short dark hair, weathered strong hands...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian man with warm tan skin, short dark hair, weathered strong hands...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena24-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of brazilian welding workshop bathed in golden-hour window light, equipment arranged, sense of legac...
+[ARCKHÉimg] prompt: Wide cinematic shot of brazilian welding workshop bathed in golden-hour window light, equipment arranged, sense of legac...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena25-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian man with warm tan skin, short dark hair, weathered strong hands, focused inten...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian man with warm tan skin, short dark hair, weathered strong hands, focused inten...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/soldador_2026-04-23/imgs/cena25-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [criaprof:soldador] ✅ 50/50 em 109.8s (fails=0)
@@ -212,27 +212,27 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s arc welding electrode rods and a dark welding helmet on a workbench, shot on 35mm film, cARCKHÉtic grad...
+[ARCKHÉimg] prompt: Close-up of 1980s arc welding electrode rods and a dark welding helmet on a workbench, shot on 35mm film, cinematic grad...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost01.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian welding workshop with sparks, metal scraps and old pinup calendar, shot on 35mm film, cARCKHÉtic gradin...
+[ARCKHÉimg] prompt: Vintage brazilian welding workshop with sparks, metal scraps and old pinup calendar, shot on 35mm film, cinematic gradin...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost02.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Old metalworking manual open on a workbench with a scorched cover, shot on 35mm film, cARCKHÉtic grading, warm tungsten l...
+[ARCKHÉimg] prompt: Old metalworking manual open on a workbench with a scorched cover, shot on 35mm film, cinematic grading, warm tungsten l...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost03.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s workshop with a desktop computer running welding CAD software, cARCKHÉtic, shallow depth of field, natural li...
+[ARCKHÉimg] prompt: Early 2000s workshop with a desktop computer running welding CAD software, cinematic, shallow depth of field, natural li...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone showing a job-scheduling app on a dusty workbench, cARCKHÉtic, shallow depth of field, natural light, editor...
+[ARCKHÉimg] prompt: A smartphone showing a job-scheduling app on a dusty workbench, cinematic, shallow depth of field, natural light, editor...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost05.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of modern MIG welding gun with gas feed beside an older stick electrode setup, cARCKHÉtic, shallow depth of fiel...
+[ARCKHÉimg] prompt: Close-up of modern MIG welding gun with gas feed beside an older stick electrode setup, cinematic, shallow depth of fiel...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost06.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 7/20 ── nost07.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -244,7 +244,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost08.png  (server=2.15s wall=2.3s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern welding workshop integrating craft and AI inspection, neo-noir clinical lighting, soft g...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern welding workshop integrating craft and AI inspection, neo-noir clinical lighting, soft g...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost09.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,23 +252,23 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost10.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost11.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage arc welding rods, helmet, and gloves on a wooden surface, 1980s domestic warmth, shot on 35mm film, cARCKHÉtic gr...
+[ARCKHÉimg] prompt: Vintage arc welding rods, helmet, and gloves on a wooden surface, 1980s domestic warmth, shot on 35mm film, cinematic gr...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost12.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s brazilian welding workshop with a desktop computer showing welding design CAD software, cARCKHÉtic, shallow d...
+[ARCKHÉimg] prompt: Early 2000s brazilian welding workshop with a desktop computer showing welding design CAD software, cinematic, shallow d...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost13.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a smartphone running a job-scheduling app for welders next to arc welding rods, helmet, and gloves, cARCKHÉti...
+[ARCKHÉimg] prompt: Close-up of a smartphone running a job-scheduling app for welders next to arc welding rods, helmet, and gloves, cinemati...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost14.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote project consultation session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth of ...
+[ARCKHÉimg] prompt: A laptop showing a remote project consultation session, 2020-era improvised home workspace, cinematic, shallow depth of ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost15.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost17.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian welding workshop integrating classic expertise and AI technology, neo-noir cli...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian welding workshop integrating classic expertise and AI technology, neo-noir cli...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost18.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/soldador_2026-04-23/imgs/nost20.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:soldador] ✅ 20/20 em 44.0s (fails=0)

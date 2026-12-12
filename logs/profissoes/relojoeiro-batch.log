@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena14-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: neighborhood watch-repair shop set up for a watch repair consultation, chairs or bed positioned, natural light, cARCKHÉti...
+[ARCKHÉimg] prompt: neighborhood watch-repair shop set up for a watch repair consultation, chairs or bed positioned, natural light, cinemati...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena15-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -141,7 +141,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena17-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 35/50 ── cena18-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: neighborhood watch-repair shop with a tripod smartphone set up for watch-repair short video, ring light visible, cARCKHÉt...
+[ARCKHÉimg] prompt: neighborhood watch-repair shop with a tripod smartphone set up for watch-repair short video, ring light visible, cinemat...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena18-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 36/50 ── cena18-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena24-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian man with warm light skin, medium-length dark hair, very precise...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian man with warm light skin, medium-length dark hair, very precise...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena24-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of neighborhood watch-repair shop bathed in golden-hour window light, equipment arranged, sense of l...
+[ARCKHÉimg] prompt: Wide cinematic shot of neighborhood watch-repair shop bathed in golden-hour window light, equipment arranged, sense of l...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena25-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian man with warm light skin, medium-length dark hair, very precise patient eyes, ...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian man with warm light skin, medium-length dark hair, very precise patient eyes, ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/relojoeiro_2026-04-23/imgs/cena25-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [criaprof:relojoeiro] ✅ 50/50 em 110.1s (fails=0)
@@ -212,27 +212,27 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s watchmaker's bench with tiny screwdrivers, loupe and a pocket watch, shot on 35mm film, cARCKHÉtic grad...
+[ARCKHÉimg] prompt: Close-up of 1980s watchmaker's bench with tiny screwdrivers, loupe and a pocket watch, shot on 35mm film, cinematic grad...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost01.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian watch-repair shop with hanging clocks of all sizes ticking, shot on 35mm film, cARCKHÉtic grading, warm...
+[ARCKHÉimg] prompt: Vintage brazilian watch-repair shop with hanging clocks of all sizes ticking, shot on 35mm film, cinematic grading, warm...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost02.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Old watchmaking manual open beside a disassembled mechanical movement, shot on 35mm film, cARCKHÉtic grading, warm tungst...
+[ARCKHÉimg] prompt: Old watchmaking manual open beside a disassembled mechanical movement, shot on 35mm film, cinematic grading, warm tungst...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost03.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s watch shop with a desktop computer running parts inventory software, cARCKHÉtic, shallow depth of field, natu...
+[ARCKHÉimg] prompt: Early 2000s watch shop with a desktop computer running parts inventory software, cinematic, shallow depth of field, natu...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a quartz watch being battery-tested on a modern workbench, cARCKHÉtic, shallow depth of field, natural light,...
+[ARCKHÉimg] prompt: Close-up of a quartz watch being battery-tested on a modern workbench, cinematic, shallow depth of field, natural light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost05.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone showing a client watch-order tracking app on a workbench, cARCKHÉtic, shallow depth of field, natural light,...
+[ARCKHÉimg] prompt: A smartphone showing a client watch-order tracking app on a workbench, cinematic, shallow depth of field, natural light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost06.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 7/20 ── nost07.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -244,7 +244,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost08.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern watch-repair shop integrating craft tradition and AI, neo-noir clinical lighting, soft g...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern watch-repair shop integrating craft tradition and AI, neo-noir clinical lighting, soft g...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost09.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,15 +252,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost10.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost11.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage a loupe, watch screwdrivers and tweezers on a wooden surface, 1980s domestic warmth, shot on 35mm film, cARCKHÉti...
+[ARCKHÉimg] prompt: Vintage a loupe, watch screwdrivers and tweezers on a wooden surface, 1980s domestic warmth, shot on 35mm film, cinemati...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost12.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s neighborhood watch-repair shop with a desktop computer showing watch parts inventory software, cARCKHÉtic, sh...
+[ARCKHÉimg] prompt: Early 2000s neighborhood watch-repair shop with a desktop computer showing watch parts inventory software, cinematic, sh...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost13.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -268,7 +268,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost14.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote watch consultation with photos session, 2020-era improvised home workspace, cARCKHÉtic, shallow...
+[ARCKHÉimg] prompt: A laptop showing a remote watch consultation with photos session, 2020-era improvised home workspace, cinematic, shallow...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost15.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost17.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern neighborhood watch-repair shop integrating classic expertise and AI technology, neo-noir...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern neighborhood watch-repair shop integrating classic expertise and AI technology, neo-noir...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost18.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/relojoeiro_2026-04-23/imgs/nost20.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:relojoeiro] ✅ 20/20 em 44.0s (fails=0)

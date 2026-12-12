@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/professor-matematica_2026-04-23/imgs/cena14-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: brazilian high school math classroom set up for a math class, chairs or bed positioned, natural light, cARCKHÉtic, shallo...
+[ARCKHÉimg] prompt: brazilian high school math classroom set up for a math class, chairs or bed positioned, natural light, cinematic, shallo...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/professor-matematica_2026-04-23/imgs/cena15-ini.png  (server=2.15s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/professor-matematica_2026-04-23/imgs/cena24-ini.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian woman with warm light skin, dark hair, sharp playful eyes, conf...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian woman with warm light skin, dark hair, sharp playful eyes, conf...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/professor-matematica_2026-04-23/imgs/cena24-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of brazilian high school math classroom bathed in golden-hour window light, equipment arranged, sens...
+[ARCKHÉimg] prompt: Wide cinematic shot of brazilian high school math classroom bathed in golden-hour window light, equipment arranged, sens...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/professor-matematica_2026-04-23/imgs/cena25-ini.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian woman with warm light skin, dark hair, sharp playful eyes, confident patient t...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian woman with warm light skin, dark hair, sharp playful eyes, confident patient t...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/professor-matematica_2026-04-23/imgs/cena25-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 
 [criaprof:professor-matematica] ✅ 50/50 em 111.2s (fails=0)
@@ -212,27 +212,27 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s chalkboard filled with hand-drawn mathematical equations, shot on 35mm film, cARCKHÉtic grading, warm t...
+[ARCKHÉimg] prompt: Close-up of 1980s chalkboard filled with hand-drawn mathematical equations, shot on 35mm film, cinematic grading, warm t...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost01.png  (server=2.15s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian math classroom with wooden desks and a math olympiad poster, shot on 35mm film, cARCKHÉtic grading, war...
+[ARCKHÉimg] prompt: Vintage brazilian math classroom with wooden desks and a math olympiad poster, shot on 35mm film, cinematic grading, war...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost02.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Old math olympiad problem book open on a student desk with pencil notes, shot on 35mm film, cARCKHÉtic grading, warm tung...
+[ARCKHÉimg] prompt: Old math olympiad problem book open on a student desk with pencil notes, shot on 35mm film, cinematic grading, warm tung...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost03.png  (server=2.15s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s math classroom with a whiteboard and an overhead projector, cARCKHÉtic, shallow depth of field, natural light...
+[ARCKHÉimg] prompt: Early 2000s math classroom with a whiteboard and an overhead projector, cinematic, shallow depth of field, natural light...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone showing a math practice app next to a textbook, cARCKHÉtic, shallow depth of field, natural light, editorial...
+[ARCKHÉimg] prompt: A smartphone showing a math practice app next to a textbook, cinematic, shallow depth of field, natural light, editorial...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost05.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote math class during 2020s with equations on screen, cARCKHÉtic, shallow depth of field, natural l...
+[ARCKHÉimg] prompt: A laptop showing a remote math class during 2020s with equations on screen, cinematic, shallow depth of field, natural l...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost06.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 7/20 ── nost07.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -244,7 +244,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost08.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern math classroom integrating chalk tradition and AI, neo-noir clinical lighting, soft glas...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern math classroom integrating chalk tradition and AI, neo-noir clinical lighting, soft glas...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost09.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,11 +252,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost10.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost11.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage a whiteboard marker and math textbooks on a wooden surface, 1980s domestic warmth, shot on 35mm film, cARCKHÉtic ...
+[ARCKHÉimg] prompt: Vintage a whiteboard marker and math textbooks on a wooden surface, 1980s domestic warmth, shot on 35mm film, cinematic ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost12.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -264,11 +264,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost13.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a smartphone running a math practice mobile app next to a whiteboard marker and math textbooks, cARCKHÉtic, s...
+[ARCKHÉimg] prompt: Close-up of a smartphone running a math practice mobile app next to a whiteboard marker and math textbooks, cinematic, s...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost14.png  (server=2.15s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote math class over video session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth of...
+[ARCKHÉimg] prompt: A laptop showing a remote math class over video session, 2020-era improvised home workspace, cinematic, shallow depth of...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost15.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost17.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian high school math classroom integrating classic expertise and AI technology, ne...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian high school math classroom integrating classic expertise and AI technology, ne...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost18.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost19.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/professor-matematica_2026-04-23/imgs/nost20.png  (server=2.14s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:professor-matematica] ✅ 20/20 em 44.3s (fails=0)

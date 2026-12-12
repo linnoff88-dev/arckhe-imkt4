@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/porteiro_2026-04-23/imgs/cena14-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: brazilian apartment building lobby set up for a resident assistance, chairs or bed positioned, natural light, cARCKHÉtic,...
+[ARCKHÉimg] prompt: brazilian apartment building lobby set up for a resident assistance, chairs or bed positioned, natural light, cinematic,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/porteiro_2026-04-23/imgs/cena15-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/porteiro_2026-04-23/imgs/cena24-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian man with warm medium skin, short neat dark hair often with silv...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian man with warm medium skin, short neat dark hair often with silv...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/porteiro_2026-04-23/imgs/cena24-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of brazilian apartment building lobby bathed in golden-hour window light, equipment arranged, sense ...
+[ARCKHÉimg] prompt: Wide cinematic shot of brazilian apartment building lobby bathed in golden-hour window light, equipment arranged, sense ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/porteiro_2026-04-23/imgs/cena25-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian man with warm medium skin, short neat dark hair often with silver, alert atten...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian man with warm medium skin, short neat dark hair often with silver, alert atten...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/porteiro_2026-04-23/imgs/cena25-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [criaprof:porteiro] ✅ 50/50 em 110.0s (fails=0)
@@ -212,23 +212,23 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a 1980s brazilian apartment lobby with intercom and paper logbook, shot on 35mm film, cARCKHÉtic grading, war...
+[ARCKHÉimg] prompt: Close-up of a 1980s brazilian apartment lobby with intercom and paper logbook, shot on 35mm film, cinematic grading, war...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost01.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian building lobby with key rack and classic doorman uniform, shot on 35mm film, cARCKHÉtic grading, warm t...
+[ARCKHÉimg] prompt: Vintage brazilian building lobby with key rack and classic doorman uniform, shot on 35mm film, cinematic grading, warm t...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost02.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s lobby with a desktop computer running building management software, cARCKHÉtic, shallow depth of field, natur...
+[ARCKHÉimg] prompt: Early 2000s lobby with a desktop computer running building management software, cinematic, shallow depth of field, natur...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost03.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a modern keycard access reader replacing a traditional key, cARCKHÉtic, shallow depth of field, natural light...
+[ARCKHÉimg] prompt: Close-up of a modern keycard access reader replacing a traditional key, cinematic, shallow depth of field, natural light...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone showing a resident communication app in a lobby, cARCKHÉtic, shallow depth of field, natural light, editoria...
+[ARCKHÉimg] prompt: A smartphone showing a resident communication app in a lobby, cinematic, shallow depth of field, natural light, editoria...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost05.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -240,11 +240,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost07.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 8/20 ── nost08.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern apartment lobby integrating service tradition and AI, neo-noir clinical lighting, soft g...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern apartment lobby integrating service tradition and AI, neo-noir clinical lighting, soft g...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost08.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian apartment building lobby integrating classic expertise and AI technology, neo-...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian apartment building lobby integrating classic expertise and AI technology, neo-...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost09.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,7 +252,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost10.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost11.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -260,7 +260,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost12.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s brazilian apartment building lobby with a desktop computer showing building management software, cARCKHÉtic, ...
+[ARCKHÉimg] prompt: Early 2000s brazilian apartment building lobby with a desktop computer showing building management software, cinematic, ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost13.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -268,7 +268,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost14.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote monitoring coordination session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth ...
+[ARCKHÉimg] prompt: A laptop showing a remote monitoring coordination session, 2020-era improvised home workspace, cinematic, shallow depth ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost15.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost17.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian apartment building lobby integrating classic expertise and AI technology, neo-...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian apartment building lobby integrating classic expertise and AI technology, neo-...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost18.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/porteiro_2026-04-23/imgs/nost20.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:porteiro] ✅ 20/20 em 44.0s (fails=0)

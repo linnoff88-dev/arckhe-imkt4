@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena14-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: modern enterprise office set up for a client requirements meeting, chairs or bed positioned, natural light, cARCKHÉtic, s...
+[ARCKHÉimg] prompt: modern enterprise office set up for a client requirements meeting, chairs or bed positioned, natural light, cinematic, s...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena15-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -141,7 +141,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena17-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 35/50 ── cena18-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: modern enterprise office with a tripod smartphone set up for systems-thinking short video, ring light visible, cARCKHÉtic...
+[ARCKHÉimg] prompt: modern enterprise office with a tripod smartphone set up for systems-thinking short video, ring light visible, cinematic...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena18-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 36/50 ── cena18-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena24-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian woman with warm light skin, mid-length dark hair, sharp systemi...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian woman with warm light skin, mid-length dark hair, sharp systemi...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena24-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of modern enterprise office bathed in golden-hour window light, equipment arranged, sense of legacy ...
+[ARCKHÉimg] prompt: Wide cinematic shot of modern enterprise office bathed in golden-hour window light, equipment arranged, sense of legacy ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena25-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian woman with warm light skin, mid-length dark hair, sharp systemic eyes, calm or...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian woman with warm light skin, mid-length dark hair, sharp systemic eyes, calm or...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/analista-sistemas_2026-04-23/imgs/cena25-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [criaprof:analista-sistemas] ✅ 50/50 em 110.2s (fails=0)
@@ -212,23 +212,23 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s hand-drawn flowchart on paper with colored pencils, shot on 35mm film, cARCKHÉtic grading, warm tungste...
+[ARCKHÉimg] prompt: Close-up of 1980s hand-drawn flowchart on paper with colored pencils, shot on 35mm film, cinematic grading, warm tungste...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost01.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian office with a whiteboard covered in system diagrams, shot on 35mm film, cARCKHÉtic grading, warm tungst...
+[ARCKHÉimg] prompt: Vintage brazilian office with a whiteboard covered in system diagrams, shot on 35mm film, cinematic grading, warm tungst...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost02.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s office with a desktop computer running process-modeling software, cARCKHÉtic, shallow depth of field, natural...
+[ARCKHÉimg] prompt: Early 2000s office with a desktop computer running process-modeling software, cinematic, shallow depth of field, natural...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost03.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of colorful sticky notes on a wall mapping business processes, cARCKHÉtic, shallow depth of field, natural light...
+[ARCKHÉimg] prompt: Close-up of colorful sticky notes on a wall mapping business processes, cinematic, shallow depth of field, natural light...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost04.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote requirements workshop during 2020s, cARCKHÉtic, shallow depth of field, natural light, editoria...
+[ARCKHÉimg] prompt: A laptop showing a remote requirements workshop during 2020s, cinematic, shallow depth of field, natural light, editoria...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost05.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -240,19 +240,19 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost07.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 8/20 ── nost08.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern enterprise office integrating process tradition and AI, neo-noir clinical lighting, soft...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern enterprise office integrating process tradition and AI, neo-noir clinical lighting, soft...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost08.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern modern enterprise office integrating classic expertise and AI technology, neo-noir clini...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern modern enterprise office integrating classic expertise and AI technology, neo-noir clini...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost09.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Nostalgic 1980s brazilian modern enterprise office with analog tools and warm afternoon light, shot on 35mm film, cARCKHÉ...
+[ARCKHÉimg] prompt: Nostalgic 1980s brazilian modern enterprise office with analog tools and warm afternoon light, shot on 35mm film, cinema...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost10.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost11.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -260,7 +260,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost12.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s modern enterprise office with a desktop computer showing enterprise process modeling software, cARCKHÉtic, sh...
+[ARCKHÉimg] prompt: Early 2000s modern enterprise office with a desktop computer showing enterprise process modeling software, cinematic, sh...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost13.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -268,7 +268,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost14.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote requirements workshop session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth of...
+[ARCKHÉimg] prompt: A laptop showing a remote requirements workshop session, 2020-era improvised home workspace, cinematic, shallow depth of...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost15.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,15 +280,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost17.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern modern enterprise office integrating classic expertise and AI technology, neo-noir clini...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern modern enterprise office integrating classic expertise and AI technology, neo-noir clini...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost18.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Nostalgic 1980s brazilian modern enterprise office with analog tools and warm afternoon light, shot on 35mm film, cARCKHÉ...
+[ARCKHÉimg] prompt: Nostalgic 1980s brazilian modern enterprise office with analog tools and warm afternoon light, shot on 35mm film, cinema...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/analista-sistemas_2026-04-23/imgs/nost20.png  (server=2.13s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:analista-sistemas] ✅ 20/20 em 44.0s (fails=0)

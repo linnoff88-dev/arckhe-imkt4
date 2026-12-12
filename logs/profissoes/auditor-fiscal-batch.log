@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/auditor-fiscal_2026-04-23/imgs/cena14-fim.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: modern tax authority office set up for a taxpayer interview, chairs or bed positioned, natural light, cARCKHÉtic, shallow...
+[ARCKHÉimg] prompt: modern tax authority office set up for a taxpayer interview, chairs or bed positioned, natural light, cinematic, shallow...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/auditor-fiscal_2026-04-23/imgs/cena15-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/auditor-fiscal_2026-04-23/imgs/cena24-ini.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian man with warm medium skin, short dark hair, analytical sharp ey...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian man with warm medium skin, short dark hair, analytical sharp ey...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/auditor-fiscal_2026-04-23/imgs/cena24-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of modern tax authority office bathed in golden-hour window light, equipment arranged, sense of lega...
+[ARCKHÉimg] prompt: Wide cinematic shot of modern tax authority office bathed in golden-hour window light, equipment arranged, sense of lega...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/auditor-fiscal_2026-04-23/imgs/cena25-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian man with warm medium skin, short dark hair, analytical sharp eyes, composed me...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian man with warm medium skin, short dark hair, analytical sharp eyes, composed me...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/auditor-fiscal_2026-04-23/imgs/cena25-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [criaprof:auditor-fiscal] ✅ 50/50 em 110.4s (fails=0)
@@ -212,27 +212,27 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s paper tax declaration forms with hand-written entries, shot on 35mm film, cARCKHÉtic grading, warm tung...
+[ARCKHÉimg] prompt: Close-up of 1980s paper tax declaration forms with hand-written entries, shot on 35mm film, cinematic grading, warm tung...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost01.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage brazilian tax authority office with wooden cabinets of paper files, shot on 35mm film, cARCKHÉtic grading, warm t...
+[ARCKHÉimg] prompt: Vintage brazilian tax authority office with wooden cabinets of paper files, shot on 35mm film, cinematic grading, warm t...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost02.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Old calculator and pencil beside thick tax code volumes on a wooden desk, shot on 35mm film, cARCKHÉtic grading, warm tun...
+[ARCKHÉimg] prompt: Old calculator and pencil beside thick tax code volumes on a wooden desk, shot on 35mm film, cinematic grading, warm tun...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost03.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s tax office with a desktop computer running auditing software, cARCKHÉtic, shallow depth of field, natural lig...
+[ARCKHÉimg] prompt: Early 2000s tax office with a desktop computer running auditing software, cinematic, shallow depth of field, natural lig...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost04.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of an electronic invoice XML file being processed on a monitor, cARCKHÉtic, shallow depth of field, natural ligh...
+[ARCKHÉimg] prompt: Close-up of an electronic invoice XML file being processed on a monitor, cinematic, shallow depth of field, natural ligh...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost05.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A smartphone showing a tax-code reference app in an office, cARCKHÉtic, shallow depth of field, natural light, editorial ...
+[ARCKHÉimg] prompt: A smartphone showing a tax-code reference app in an office, cinematic, shallow depth of field, natural light, editorial ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost06.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 7/20 ── nost07.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -244,7 +244,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost08.png  (server=2.14s wall=2.3s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern tax authority office integrating paper and AI tools, neo-noir clinical lighting, soft gl...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern tax authority office integrating paper and AI tools, neo-noir clinical lighting, soft gl...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost09.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,11 +252,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost10.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost11.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage paper tax declarations and a calculator on a wooden surface, 1980s domestic warmth, shot on 35mm film, cARCKHÉtic...
+[ARCKHÉimg] prompt: Vintage paper tax declarations and a calculator on a wooden surface, 1980s domestic warmth, shot on 35mm film, cinematic...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost12.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -264,11 +264,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost13.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a smartphone running a tax-code reference mobile app next to paper tax declarations and a calculator, cARCKHÉ...
+[ARCKHÉimg] prompt: Close-up of a smartphone running a tax-code reference mobile app next to paper tax declarations and a calculator, cinema...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost14.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote tax audit interview session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth of f...
+[ARCKHÉimg] prompt: A laptop showing a remote tax audit interview session, 2020-era improvised home workspace, cinematic, shallow depth of f...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost15.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost17.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern modern tax authority office integrating classic expertise and AI technology, neo-noir cl...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern modern tax authority office integrating classic expertise and AI technology, neo-noir cl...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost18.png  (server=2.14s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/auditor-fiscal_2026-04-23/imgs/nost20.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:auditor-fiscal] ✅ 20/20 em 44.1s (fails=0)

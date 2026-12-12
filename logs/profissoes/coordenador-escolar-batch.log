@@ -117,7 +117,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/coordenador-escolar_2026-04-23/imgs/cena14-fim.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 29/50 ── cena15-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: brazilian school coordination office set up for a staff meeting, chairs or bed positioned, natural light, cARCKHÉtic, sha...
+[ARCKHÉimg] prompt: brazilian school coordination office set up for a staff meeting, chairs or bed positioned, natural light, cinematic, sha...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/coordenador-escolar_2026-04-23/imgs/cena15-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 30/50 ── cena15-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -193,15 +193,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/coordenador-escolar_2026-04-23/imgs/cena24-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 48/50 ── cena24-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Heroic cARCKHÉtic close-up portrait of the same Brazilian man with warm medium skin, short dark hair, calm organized eyes...
+[ARCKHÉimg] prompt: Heroic cinematic close-up portrait of the same Brazilian man with warm medium skin, short dark hair, calm organized eyes...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/coordenador-escolar_2026-04-23/imgs/cena24-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 49/50 ── cena25-ini.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of brazilian school coordination office bathed in golden-hour window light, equipment arranged, sens...
+[ARCKHÉimg] prompt: Wide cinematic shot of brazilian school coordination office bathed in golden-hour window light, equipment arranged, sens...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/coordenador-escolar_2026-04-23/imgs/cena25-ini.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 50/50 ── cena25-fim.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Wide cARCKHÉtic shot of the same Brazilian man with warm medium skin, short dark hair, calm organized eyes, measured dipl...
+[ARCKHÉimg] prompt: Wide cinematic shot of the same Brazilian man with warm medium skin, short dark hair, calm organized eyes, measured dipl...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/criaprof/coordenador-escolar_2026-04-23/imgs/cena25-fim.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [criaprof:coordenador-escolar] ✅ 50/50 em 110.2s (fails=0)
@@ -212,23 +212,23 @@
 
 ── 1/20 ── nost01.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of 1980s brazilian school coordinator's desk with paper reports and agenda book, shot on 35mm film, cARCKHÉtic g...
+[ARCKHÉimg] prompt: Close-up of 1980s brazilian school coordinator's desk with paper reports and agenda book, shot on 35mm film, cinematic g...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost01.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 2/20 ── nost02.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage school office with wooden filing cabinets and a school flag on the wall, shot on 35mm film, cARCKHÉtic grading, w...
+[ARCKHÉimg] prompt: Vintage school office with wooden filing cabinets and a school flag on the wall, shot on 35mm film, cinematic grading, w...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost02.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 3/20 ── nost03.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s school office with a desktop computer running school management software, cARCKHÉtic, shallow depth of field,...
+[ARCKHÉimg] prompt: Early 2000s school office with a desktop computer running school management software, cinematic, shallow depth of field,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost03.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 4/20 ── nost04.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a smartphone showing a school-parent communication app with notifications, cARCKHÉtic, shallow depth of field...
+[ARCKHÉimg] prompt: Close-up of a smartphone showing a school-parent communication app with notifications, cinematic, shallow depth of field...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost04.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 5/20 ── nost05.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote school council meeting during 2020s, cARCKHÉtic, shallow depth of field, natural light, editori...
+[ARCKHÉimg] prompt: A laptop showing a remote school council meeting during 2020s, cinematic, shallow depth of field, natural light, editori...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost05.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 6/20 ── nost06.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -240,11 +240,11 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost07.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 8/20 ── nost08.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern school coordination office integrating tradition and AI, neo-noir clinical lighting, sof...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern school coordination office integrating tradition and AI, neo-noir clinical lighting, sof...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost08.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 9/20 ── nost09.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian school coordination office integrating classic expertise and AI technology, ne...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian school coordination office integrating classic expertise and AI technology, ne...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost09.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 10/20 ── nost10.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -252,15 +252,15 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost10.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 11/20 ── nost11.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost11.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 12/20 ── nost12.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Vintage printed student reports and agenda books on a wooden surface, 1980s domestic warmth, shot on 35mm film, cARCKHÉti...
+[ARCKHÉimg] prompt: Vintage printed student reports and agenda books on a wooden surface, 1980s domestic warmth, shot on 35mm film, cinemati...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost12.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 13/20 ── nost13.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Early 2000s brazilian school coordination office with a desktop computer showing school management software, cARCKHÉtic, ...
+[ARCKHÉimg] prompt: Early 2000s brazilian school coordination office with a desktop computer showing school management software, cinematic, ...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost13.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 14/20 ── nost14.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -268,7 +268,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost14.png  (server=2.12s wall=2.2s vram=32.3GB)
 ── 15/20 ── nost15.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: A laptop showing a remote school council meeting session, 2020-era improvised home workspace, cARCKHÉtic, shallow depth o...
+[ARCKHÉimg] prompt: A laptop showing a remote school council meeting session, 2020-era improvised home workspace, cinematic, shallow depth o...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost15.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 16/20 ── nost16.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -280,7 +280,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost17.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 18/20 ── nost18.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: CARCKHÉtic wide shot of a modern brazilian school coordination office integrating classic expertise and AI technology, ne...
+[ARCKHÉimg] prompt: CINEMAtic wide shot of a modern brazilian school coordination office integrating classic expertise and AI technology, ne...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost18.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 19/20 ── nost19.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
@@ -288,7 +288,7 @@
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost19.png  (server=2.13s wall=2.2s vram=32.3GB)
 ── 20/20 ── nost20.png
 [ARCKHÉimg] model=flux2-klein quality=fast ratio=1:1 (512x512) steps=4
-[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cARCKHÉtic grading, warm tungsten light,...
+[ARCKHÉimg] prompt: Close-up of a hand-written note from the 1980s with blue ink, shot on 35mm film, cinematic grading, warm tungsten light,...
 [ARCKHÉimg] ✅ saved: /home/nmaldaner/projetos/timesmkt3/prj/ARCKHÉ/videos/gertran-nostalgia/coordenador-escolar_2026-04-23/imgs/nost20.png  (server=2.12s wall=2.2s vram=32.3GB)
 
 [gertran-nostalgia:coordenador-escolar] ✅ 20/20 em 44.1s (fails=0)
